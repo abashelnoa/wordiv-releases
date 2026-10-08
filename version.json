@@ -1,6 +1,6 @@
 {
-  "latest_version": "1.7.3",
-  "download_url": "https://github.com/abashelnoa/wordiv-releases/releases/download/v1.7.3/Wordiv-Setup.exe",
-  "sha256": "2f7430ab7e4c587b9a35e220f2f4a566f6db9030b493eb07759091a85cef7163",
-  "release_notes": "הוראות מעודכנות וסרטון ההדרכה החדש."
+  "latest_version": "1.7.5",
+  "download_url": "https://github.com/abashelnoa/wordiv-releases/releases/download/v1.7.5/Wordiv-Setup.exe",
+  "sha256": "b63da32494770af1e8de36ce98b861119b788dee23f069bd84f890a3bf418479",
+  "release_notes": "שיפור ניסוח ועוזר כתיבה: מודל חזק יותר וכתיבה טבעית יותר."
 }
